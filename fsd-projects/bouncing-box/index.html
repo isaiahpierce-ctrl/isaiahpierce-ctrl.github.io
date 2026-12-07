@@ -62,7 +62,10 @@
 			//////////////////////////////////////////////////////////////////
 			
 			// TODO 2 - Variable declarations 
-			
+			function update() {
+				positionX = positionX + 10;
+				moveBoxTo(positionX);
+			}
 
 			
 			/* 
@@ -81,7 +84,9 @@
 			the left side of the screen.
 			*/
 			function handleBoxClick() {
-				
+				function update() {
+					moveBoxTo(boardWidth);
+				}
 
 
 			};
